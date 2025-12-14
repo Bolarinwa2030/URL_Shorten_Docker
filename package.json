@@ -1,0 +1,13 @@
+{
+  "name": "url-shortener-api",
+  "version": "1.0.0",
+  "description": "A containerized URL shortener API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.4.4"
+  }
+}
